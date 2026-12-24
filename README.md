@@ -4,7 +4,7 @@
 
 I'm Oluwatobi Bright-Awonuga, an IT student based in the Maryland–Washington, DC area. I'm interested in cybersecurity, cloud infrastructure, systems administration, and AI-assisted software development. I enjoy taking what I learn in the classroom and applying it to hands-on labs, web projects, technical support, and collaborative experiences.
 
-[Portfolio](https://tobi-bright-portfolio.twiggylamb1024.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/tobi-bright-ab0135326) · [Résumé (PDF)](https://tobi-bright-portfolio.twiggylamb1024.chatgpt.site/assets/Tobi-Bright-Resume.pdf)
+[Portfolio](https://tobibright.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/tobi-bright-ab0135326) · [Résumé (PDF)](https://tobibright.pages.dev/assets/Tobi-Bright-Resume.pdf)
 
 ## Selected projects
 
@@ -45,7 +45,7 @@ Each repository includes a project overview, my contributions, relevant technolo
 ## Education and professional development
 
 - **Towson University** — B.S. Information Technology, expected May 2028
-- **CompTIA Security+ (SY0-701)** — Certified July 23, 2025; expires July 23, 2028. [View certification in my portfolio](https://tobi-bright-portfolio.twiggylamb1024.chatgpt.site/#skills).
+- **CompTIA Security+ (SY0-701)** — Certified July 23, 2025; expires July 23, 2028. [View certification in my portfolio](https://tobibright.pages.dev/#skills).
 - **Tek4Tomorrow** — Applied cybersecurity training, June–August 2025; continued involvement
 - **FTI Consulting IMPACT Program** — Selected December 2026 for the upcoming 2027 program
 - **Management Leadership for Tomorrow (MLT)** — Ascend Career Accelerator Scholar, Aug 2025–Feb 2026
@@ -55,4 +55,4 @@ Each repository includes a project overview, my contributions, relevant technolo
 
 I'm always interested in learning from other technology professionals, collaborating on projects, and exploring opportunities in cybersecurity, IT, cloud security, and AI.
 
-[View my full portfolio](https://tobi-bright-portfolio.twiggylamb1024.chatgpt.site/) · [Connect on LinkedIn](https://www.linkedin.com/in/tobi-bright-ab0135326)
+[View my full portfolio](https://tobibright.pages.dev/) · [Connect on LinkedIn](https://www.linkedin.com/in/tobi-bright-ab0135326)
